@@ -22,6 +22,8 @@
 - <a href="../_static/pdfs/ai-in-science/Alex2012.pdf" target="_blank" rel="noopener">[ImageNet Classification with Deep Convolutional Neural Networks (Krizhevsky, Sutskever, Hinton)(En)(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/NN-based_MD.pdf" target="_blank" rel="noopener">[Neural-network-based MD simulations reveal that proton transport in water is doubly gated by sequential hydrogen (Gomez, Thompson, Laage)(En)(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/WeiZhun2019.pdf" target="_blank" rel="noopener">[Physicas-Inspired CNN for solving full-wave inverse scattering problems (魏准, 陈旭东)(En)(PDF)]</a>
+- <a href="../_static/pdfs/ai-in-science/Alzubaidi2021_Review_of_deep_learning.pdf" target="_blank" rel="noopener">[Review of deep learning:concepts, CNN architectures, challenges, applications, future directions (Alzubaidi,张景兰, 段晔等)(En)(PDF)]</a>
+- <a href="../_static/pdfs/ai-in-science/LiZewen-A_Survey_of_CNNs.pdf" target="_blank" rel="noopener">[A Survey of CNNs: Analysis, Applications, and Prospects (李泽文，刘凡，杨文杰，彭守恒，周俊)(En)(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/Ex261119.pdf" target="_blank" rel="noopener">[习题-梯度下降法(中文)(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/Ex261126.pdf" target="_blank" rel="noopener">[习题-ReLU激活函数与权重的初始化)(中文)(PDF)]</a>
 
