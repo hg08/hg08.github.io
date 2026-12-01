@@ -26,6 +26,7 @@
 - <a href="../_static/pdfs/ai-in-science/LiZewen-A_Survey_of_CNNs.pdf" target="_blank" rel="noopener">[A Survey of CNNs: Analysis, Applications, and Prospects (李泽文，刘凡，杨文杰，彭守恒，周俊)(En)(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/Ex261119.pdf" target="_blank" rel="noopener">[习题-梯度下降法(中文)(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/Ex261126.pdf" target="_blank" rel="noopener">[习题-ReLU激活函数与权重的初始化)(中文)(PDF)]</a>
+- <a href="../_static/pdfs/ai-in-science/Ex261203.pdf" target="_blank" rel="noopener">[习题-卷积神经网络)(中文)(PDF)]</a>
 
 
 ## 课件
@@ -46,4 +47,5 @@
 - [项目0: AI科学计算环境与Notebook指南](../_static/downloads/ai-in-science/ML_Proj0.zip)
 - [项目1-3: 利用ML预测材料的性质](../_static/downloads/ai-in-science/ML_Proj1-3.zip)
 - [MLP_code(CN)](../_static/downloads/ai-in-science/MLP_code.zip)
+- [CNN_code(En)](../_static/downloads/ai-in-science/cnn_proj1.zip)
 
