@@ -40,6 +40,7 @@
 - <a href="../_static/pdfs/ai-in-science/5_pca.pdf" target="_blank" rel="noopener">[5_主成分分析(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/6_NN.pdf" target="_blank" rel="noopener">[6_全连接神经网络与训练基础(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/7_cnn.pdf" target="_blank" rel="noopener">[7_卷积神经网络(PDF)]</a>
+- <a href="../_static/pdfs/ai-in-science/8_transformer.pdf" target="_blank" rel="noopener">[8_Tranformer(PDF)]</a>
 
 ## 代码
 
