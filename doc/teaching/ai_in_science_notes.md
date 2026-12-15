@@ -28,6 +28,8 @@
 - <a href="../_static/pdfs/ai-in-science/Waswani-NIPS2017.pdf" target="_blank" rel="noopener">[Attention is All You Need (Waswani,Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin)(En)(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/Lipman-2210.02747v2.pdf" target="_blank" rel="noopener">[Flow Matching for Generative Modeling (Lipman, Chen, Ben-Hamu, Nickel, Le)(En)(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/Noe-2306.15030v2.pdf" target="_blank" rel="noopener">[Equivariant flow matching (Klein, Kramer, Noe)(En)(PDF)]</a>
+- <a href="../_static/pdfs/ai-in-science/Dax-2305.17161v2.pdf" target="_blank" rel="noopener">[Flow Matching for Scalable Simulation-Based Inference (Dax, Wildberger, Buchholz, Green, Macke, Schoelkopf)(En)(PDF)]</a>
+- <a href="../_static/pdfs/ai-in-science/Favaro-2405.09629v3.pdf" target="_blank" rel="noopener">[CaloDREAM -- Detector Response Emulation via Attentive flow Matching (Favaro, Ore, Schweitzer, Plehn)(En)(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/Wood-2406.04713v1.pdf" target="_blank" rel="noopener">[FlowMM: Generating Materials with Riemannian Flow Matching(Miller, Chen, Sriram, Wood)(En)(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/Ex261119.pdf" target="_blank" rel="noopener">[习题-梯度下降法(中文)(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/Ex261126.pdf" target="_blank" rel="noopener">[习题-ReLU激活函数与权重的初始化)(中文)(PDF)]</a>
