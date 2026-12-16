@@ -46,6 +46,7 @@
 - <a href="../_static/pdfs/ai-in-science/6_NN.pdf" target="_blank" rel="noopener">[6_全连接神经网络与训练基础(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/7_cnn.pdf" target="_blank" rel="noopener">[7_卷积神经网络(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/8_transformer.pdf" target="_blank" rel="noopener">[8_Tranformer(PDF)]</a>
+- <a href="../_static/pdfs/ai-in-science/9_flow_matching.pdf" target="_blank" rel="noopener">[9_Flow_Matching(PDF)]</a>
 
 ## 代码
 
