@@ -62,7 +62,9 @@
 - [MLP_code(CN)](../_static/downloads/ai-in-science/MLP_code.zip)
 - [CNN_code(En)](../_static/downloads/ai-in-science/cnn_proj1.zip)
 - [Flow_Matching_code(En)](../_static/downloads/ai-in-science/Flow_Matching_code.zip)
-- [VAE_code(En)](../_static/downloads/ai-in-science/vae.zip)
+- [VAE_code](../_static/downloads/ai-in-science/vae.zip)
+- [DDPM_code](../_static/downloads/ai-in-science/proj_ddpm.zip)
+- [MNIST_Generation_code](../_static/downloads/ai-in-science/proj_MNIST_Generation.zip)
 
 ## 参考书
 - <a href="../_static/pdfs/ai-in-science/Intro_ML_with_Python.pdf" target="_blank" rel="noopener">[Introduction to Machine Learning with Python (难度：1)(En,PDF)]</a>
