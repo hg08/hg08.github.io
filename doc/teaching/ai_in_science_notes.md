@@ -49,7 +49,8 @@
 - <a href="../_static/pdfs/ai-in-science/7_cnn.pdf" target="_blank" rel="noopener">[7_卷积神经网络(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/8_transformer.pdf" target="_blank" rel="noopener">[8_Tranformer(PDF)]</a>
 - <a href="../_static/pdfs/ai-in-science/9_flow_matching.pdf" target="_blank" rel="noopener">[9_Flow_Matching(PDF)]</a>
-- <a href="../_static/pdfs/ai-in-science/10_VAE.pdf" target="_blank" rel="noopener">[9_VAE(PDF)]</a>
+- <a href="../_static/pdfs/ai-in-science/10_VAE.pdf" target="_blank" rel="noopener">[10_VAE(PDF)]</a>
+- <a href="../_static/pdfs/ai-in-science/11_ddpm.pdf" target="_blank" rel="noopener">[11_去噪扩散概率模型(PDF)]</a>
 
 ## 代码
 
